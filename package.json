@@ -1,0 +1,10 @@
+{
+  "name": "craigslist-alerts",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Chrome extension: Craigslist new-post alerts + poster info helper",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "clean": "node scripts/build.mjs --clean-only"
+  }
+}

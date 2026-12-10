@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.venv/
+node_modules/
+dist/
+*.pem
+_pack_src/
+craigslist-poster-info.zip
+craigslist-poster-info.crx
